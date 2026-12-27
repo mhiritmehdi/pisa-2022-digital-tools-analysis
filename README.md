@@ -3,6 +3,13 @@
 Projet de statistique de 1A à l'ENSAI (2026-2027).
 Groupe 41.
 
+## Membres du groupe
+
+- SEKALI Aymène
+- MHIRIT Mehdi
+- SAADA Ilyas
+- NADER Alexandre
+
 ## Problématique
 
 Dans quelle mesure les différents usages des outils numériques sont-ils associés aux performances scolaires des élèves ?
