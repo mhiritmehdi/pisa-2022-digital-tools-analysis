@@ -53,3 +53,9 @@ rsconnect/
 src/*.o
 src/*.so
 src/*.dll
+
+# PISA datasets
+/data/raw/*
+/data/processed/*
+!/data/raw/.gitkeep
+!/data/processed/.gitkeep
